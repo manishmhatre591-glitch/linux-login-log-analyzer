@@ -1,2 +1,34 @@
-# linux-login-log-analyzer
-Linux-based Login Log Analyzer using grep and awk
+# Linux Login Log Analyzer
+
+## About
+A beginner cybersecurity project built using Linux commands in Termux.
+
+## Features
+- Analyze simulated login records
+- Identify successful and failed login attempts
+- Count login attempts user-wise
+- Detect repeated failed login attempts
+- Generate security alert reports
+
+## Tools Used
+- Linux
+- Termux
+- grep
+- awk
+- sort
+- uniq
+
+## Security Alert Rule
+Users with 3 or more failed login attempts are flagged.
+
+## Project Files
+- `login.log`
+- `security_alert.txt`
+
+## Learning Outcomes
+- Linux command-line practice
+- Basic log analysis
+- Failed login detection
+- Security alert generation
+
+**Note:** This project uses simulated login records for educational purposes.
