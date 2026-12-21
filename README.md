@@ -32,3 +32,15 @@ Users with 3 or more failed login attempts are flagged.
 - Security alert generation
 
 **Note:** This project uses simulated login records for educational purposes.
+
+
+## Project Screenshots
+
+### 1. Login Analysis
+![Login Analysis](01-login-analysis.jpg.jpeg)
+
+### 2. User-wise Login Counts
+![User Counts](02-user-counts.jpg.jpeg)
+
+### 3. Security Alert
+![Security Alert](03-security-alert.jpg.jpeg)
